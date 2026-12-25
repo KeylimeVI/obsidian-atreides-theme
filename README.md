@@ -4,12 +4,16 @@ A dark-first and light-capable Obsidian theme built to the House Atreides & Cala
 Imperial Charter aesthetic from [Langscape](https://github.com/KeylimeVI/Langscape).
 It is completely offline: no `@import`, no remote fonts, and no network assets.
 
+![Atreides dark mode in Obsidian](screenshot.png)
+
 - **Dark mode — "House Atreides":** near-obsidian charcoal (`#050607`), elevated slate
   surfaces (`#0a0b0c` / `#0f1112`), deep pine-teal (`#1a3129` / `#234237`), burnished
   champagne gold (`#c4b08b` / `#e4d7bc`), warm ivory ink (`#e5ded0` / `#d3cec3`), muted
   stone (`#9fa4a0`), and gold hairline borders.
 - **Light mode — "Caladan":** parchment (`#f3efe6` / `#faf7f0` / `#ece6d9`), pine-teal
   (`#1d4538`), antique gold (`#876d3f` / `#a68852`), and ink (`#141716` / `#252b28`).
+
+![Caladan light mode in Obsidian](screenshot-light.png)
 
 ## Installation
 
